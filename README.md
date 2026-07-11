@@ -218,7 +218,7 @@ I'm particularly interested in:
 
 - **LinkedIn:** https://www.linkedin.com/in/ravuri-jeetendra
 - **GitHub:** https://github.com/Ravuri-Jeetu
-- **Email:** 24215a6605@gmail.com
+- **Email:** ravurijeetendra2006@gmail.com
 
 ---
 
